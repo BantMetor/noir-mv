@@ -1,0 +1,10 @@
+*.jpg
+!Cover-2.jpg
+*.ogg
+*.mp4
+*.npy
+*.log
+__pycache__/
+.venv/
+.env
+投稿文案.md
